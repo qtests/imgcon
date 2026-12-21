@@ -154,19 +154,21 @@ if __name__ == "__main__":
     #     shutil.rmtree(out_folder)
     #     print(f"Removed directory: {out_folder}")
 
+    input_pdf="input.pdf"
+
     pdf_to_image_pdf(
-        pdf_path        = os.path.join(out_folder, "Meravi_BusinessCard_MiryungKim_KR_print.pdf"),
+        pdf_path        = os.path.join(out_folder, input_pdf),
         output_folder   = out_folder,
         final_pdf_path  = final_pdf_path,
-        zoom            = 4,
+        zoom            = 2,
         reso            = 100.0,
         first_step      = True
     )
 
     work_folder = "temp_jpegs"
     pdfs = [
-            "Meravi_BusinessCard_MiryungKim_EN_print.pdf",
-            "Meravi_BusinessCard_MiryungKim_KR_print.pdf"
+            "A.pdf",
+            "B.pdf"
         ]
 
     # merged = fitz.open()
